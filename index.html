@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dipesh Biswas Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      margin: 20px 0;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+      animation: slideUp 1s ease;
+    }
+
+    section:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #2a5298;
+    }
+
+    .icon {
+      margin-right: 10px;
+      color: #1e3c72;
+    }
+
+    .contact p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: white;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 28px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1><i class="fa-solid fa-anchor"></i> Dipesh Biswas</h1>
+  <p>Sailor</p>
+</header>
+
+<div class="container">
+
+<section>
+  <h2><i class="fa-solid fa-user icon"></i>Self Introduction</h2>
+  <p>Hello! My name is Dipesh Biswas. I am a dedicated and hardworking Sailor with strong discipline, teamwork skills, and a passion for continuous learning and growth.</p>
+</section>
+
+<section>
+  <h2><i class="fa-solid fa-graduation-cap icon"></i>Qualification</h2>
+  <p>Undergraduate (UG) BA ENGLISH</p>
+</section>
+
+<section>
+  <h2><i class="fa-solid fa-briefcase icon"></i>Profession</h2>
+  <p>Sailor</p>
+</section>
+
+<section>
+  <h2><i class="fa-solid fa-futbol icon"></i>Project History</h2>
+  <p>I was a Football Player played in interhouse match and won a trophy for the house</p>
+</section>
+
+<section class="contact">
+  <h2><i class="fa-solid fa-address-book icon"></i>Contact Details</h2>
+  <p><i class="fa-solid fa-phone"></i> +91 6296748089</p>
+  <p><i class="fa-solid fa-envelope"></i> dipeshbiswas744@gmail.com</p>
+  <p><i class="fa-solid fa-location-dot"></i> Chouldari, South Andaman, Andaman & Nicobar Islands</p>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Dipesh Biswas | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
+
